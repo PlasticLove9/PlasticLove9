@@ -1,3 +1,3 @@
-### Hi, I'm PlasticLove9
+### 👋 Hi there, glad you stopped by.
 
-Interested in **Electrical Engineering** and **Computer Science** — exploring hardware, software, and everything in between.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=1800&pause=350&color=8B949E&multiline=true&repeat=false&width=760&height=190&lines=%F0%9F%92%A1+EE+%26+CS+%E2%80%94+circuits%2C+embedded+%26+wireless+to+AI+infra+%26+systems.;%F0%9F%8C%B1+Learning+computer+architecture%2C+OS+memory%2C+compilers+%26+hardware-aware+AI.;%F0%9F%8C%8C+Fascinated+by+spatial+intelligence+and+world+models.;%F0%9F%94%AC+Always+have+a+soft+spot+for+math%2C+physics%2C+and+chemistry.;%F0%9F%97%BA%EF%B8%8F+Off+the+screen%3A+history%2C+traveling%2C+and+wandering+new+places.;%F0%9F%98%B4+Sleeping+is+my+favorite+low-power+mode.)](https://github.com/PlasticLove9)
